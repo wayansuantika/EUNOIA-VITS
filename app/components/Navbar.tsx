@@ -1,0 +1,37 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+
+const links = [
+  { href: "/shop", label: "Shop" },
+  { href: "/science", label: "Science" },
+  { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
+];
+
+export default function Navbar() {
+  return (
+    <header className="border-b border-white/10 bg-background/90 backdrop-blur">
+      <nav className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4 sm:px-8 lg:px-10">
+        <Link href="/" className="flex items-center">
+          <Image
+            src="/LogoEunoiaWhite.png"
+            alt="EUNOIA"
+            width={120}
+            height={40}
+            className="h-10 w-auto"
+            priority
+          />
+        </Link>
+        <div className="flex items-center gap-5 text-sm text-muted-foreground">
+          {links.map((link) => (
+            <Link key={link.href} href={link.href} className="transition hover:text-foreground">
+              {link.label}
+            </Link>
+          ))}
+        </div>
+      </nav>
+    </header>
+  );
+}
