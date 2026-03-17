@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ProductDetails, createWhatsAppLink } from "@/app/lib/products";
+import SinglePackPreview from "@/app/components/SinglePackPreview";
 
 type ProductPageProps = {
   product: ProductDetails;
@@ -38,8 +39,15 @@ const usageMomentsBySlug: Record<ProductDetails["slug"], string[]> = {
   ],
 };
 
+const singlePackImageBySlug: Partial<Record<ProductDetails["slug"], string>> = {
+  "cellular-energy": "/products/vitality-single-pack.png",
+  "total-defense": "/products/afterglow-single-pack.png",
+  "zen-matrix": "/products/unwind-single-pack.png",
+};
+
 export default function ProductPage({ product }: ProductPageProps) {
   const usageMoments = usageMomentsBySlug[product.slug];
+  const singlePackImage = singlePackImageBySlug[product.slug];
 
   return (
     <div className="space-y-10">
@@ -88,16 +96,25 @@ export default function ProductPage({ product }: ProductPageProps) {
             </div>
           </div>
 
-          <div className="relative flex justify-center rounded-3xl border border-white/10 bg-black/20 px-4 py-8">
-            <div className="absolute inset-0 rounded-3xl opacity-60 blur-3xl" style={{ backgroundColor: product.glow }} />
-            <Image
-              src={product.image}
-              alt={product.name}
-              width={360}
-              height={520}
-              className="relative h-auto w-62.5 drop-shadow-[0_16px_44px_rgba(0,0,0,0.45)] sm:w-75"
-              priority
-            />
+          <div className="space-y-4">
+            <div className="relative flex justify-center rounded-3xl border border-white/10 bg-black/20 px-4 py-8">
+              <div className="absolute inset-0 rounded-3xl opacity-60 blur-3xl" style={{ backgroundColor: product.glow }} />
+              <Image
+                src={product.image}
+                alt={product.name}
+                width={360}
+                height={520}
+                className="relative h-auto w-62.5 drop-shadow-[0_16px_44px_rgba(0,0,0,0.45)] sm:w-75"
+                priority
+              />
+            </div>
+
+            {singlePackImage && (
+              <div className="rounded-3xl border border-white/10 bg-black/15 p-4 sm:p-5">
+                <p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground">Inside the Pack</p>
+                <SinglePackPreview image={singlePackImage} name={product.name} />
+              </div>
+            )}
           </div>
         </div>
       </section>
