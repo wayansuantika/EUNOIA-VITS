@@ -113,7 +113,7 @@ export const products: ProductDetails[] = [
   },
   {
     slug: "cellular-energy",
-    name: "Cellular Energy",
+    name: "Vitality Gummy",
     isFeatured: false,
     shortLabel: "NAD+ Boosting",
     state: "Energy",
@@ -129,10 +129,10 @@ export const products: ProductDetails[] = [
       "250mg NMN",
       "100mg CoQ10"
     ],
-    image: "/products/eunoia-cellular-pack.png",
+    image: "/products/vitality-pack.png",
     gradient: "from-[#8A5CFF] via-[#B46AFF] to-[#FF5C5C]",
     glow: "rgba(180,106,255,0.32)",
-    orderText: "Hi I want to order EUNOIA CELLULAR ENERGY",
+    orderText: "Hi I want to order EUNOIA VITALITY GUMMY",
     seoKeywords: [
       "NAD+ booster gummies",
       "NMN supplement",
@@ -143,7 +143,7 @@ export const products: ProductDetails[] = [
   },
   {
     slug: "total-defense",
-    name: "Total Defense",
+    name: "Afterglow Gummy",
     isFeatured: false,
     shortLabel: "Complete Immunity",
     state: "Protection",
@@ -161,10 +161,10 @@ export const products: ProductDetails[] = [
       "Zinc",
       "B-Complex"
     ],
-    image: "/products/eunoia-total-defense-pack.png",
+    image: "/products/afterglow-pack.png",
     gradient: "from-[#FFD35A] via-[#FF8A00] to-[#FF5C5C]",
     glow: "rgba(255,211,90,0.32)",
-    orderText: "Hi I want to order EUNOIA TOTAL DEFENSE",
+    orderText: "Hi I want to order EUNOIA AFTERGLOW GUMMY",
     seoKeywords: [
       "immunity gummies",
       "vitamin D3 K2 supplement",
@@ -175,7 +175,7 @@ export const products: ProductDetails[] = [
   },
   {
     slug: "zen-matrix",
-    name: "Zen Matrix",
+    name: "Unwind Gummy",
     isFeatured: false,
     shortLabel: "Cortisol Control",
     state: "Relaxation",
@@ -191,10 +191,10 @@ export const products: ProductDetails[] = [
       "Ashwagandha KSM-66",
       "Magnesium"
     ],
-    image: "/products/eunoia-zen-matrix.png",
+    image: "/products/unwind-pack.png",
     gradient: "from-[#FF3F86] via-[#C4A6FF] to-[#63E6E2]",
     glow: "rgba(196,166,255,0.34)",
-    orderText: "Hi I want to order EUNOIA ZEN MATRIX",
+    orderText: "Hi I want to order EUNOIA UNWIND GUMMY",
     seoKeywords: [
       "ashwagandha gummies",
       "stress relief gummies",
